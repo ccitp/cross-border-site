@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# 发布工具与凭据不入索引
+Disallow: /publisher.html
+Disallow: /token.txt
+Disallow: /.gh_token
+Disallow: /logo-options.html
+
+Sitemap: https://milcn.com/sitemap.xml
