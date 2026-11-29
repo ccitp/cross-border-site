@@ -1,0 +1,115 @@
+{
+  "en": {
+    "nav": { "products": "Products", "insights": "Insights", "about": "About" },
+    "home": {
+      "kicker": "Specification catalogue",
+      "h1": "Products you can *specify*, compare, and source.",
+      "lede": "Civil industrial goods for private label and wholesale buyers. Every page carries the specification sheet buyers ask for first — material, tolerance, MOQ, lead time and certification.",
+      "ctaPrimary": "Browse the catalogue",
+      "ctaSecondary": "What this site is",
+      "latestProducts": "Latest products",
+      "allProducts": "All products",
+      "latestInsights": "Latest insights",
+      "allInsights": "All insights"
+    },
+    "products": {
+      "kicker": "Catalogue",
+      "h1": "Products",
+      "lede": "Browse the catalogue by category. Every page carries the spec sheet buyers ask for first: material, tolerance, MOQ, lead time and certification."
+    },
+    "blog": {
+      "kicker": "Journal",
+      "h1": "Insights",
+      "lede": "Practical notes on sourcing civil industrial goods: what to check, what to ask, and where the surprises are."
+    },
+    "about": {
+      "kicker": "About",
+      "h1": "What this site is",
+      "lede": "A product showcase for civil industrial goods — specifications, not storefronts.",
+      "purposeTitle": "Purpose",
+      "purposeText": "This site exists to show what we work with. Each product page carries the specifications a buyer needs in order to judge fit: material, dimensions, tolerance, MOQ, lead time and certification.",
+      "canDoTitle": "What you can do here",
+      "canDoText": "Browse the catalogue, filter by category, and read the notes for sourcing context. Everything is readable without an account — there is no cart, no checkout and no login.",
+      "notTitle": "What it is not",
+      "notText": "A showcase only. No prices are quoted and no orders are taken on this site. Specification values are indicative and confirmed in writing on request.",
+      "contactTitle": "Contact",
+      "contactLabel": "Email"
+    },
+    "footer": { "rights": "MILCN. Updated weekly.", "home": "Home" },
+    "ui": {
+      "emptyDefault": "Nothing published yet — first entry is on its way.",
+      "emptyProducts": "No products published yet.",
+      "emptyProductsFilter": "No products match this filter.",
+      "emptyPosts": "No notes published yet.",
+      "emptyPostsFilter": "No notes match this filter.",
+      "filterAll": "All"
+    },
+    "meta": {
+      "homeTitle": "MILCN — Civil Industrial Goods, Specified",
+      "homeDesc": "Specification sheets for civil industrial components: bearings, hydraulic hose, flanges, gear motors, lighting and fasteners. Material, tolerance, MOQ and certification on every page.",
+      "productsTitle": "Products — Civil Industrial Components | MILCN",
+      "productsDesc": "Browse civil industrial components by category: mechanical, hydraulic, pipe fitting, electric, lighting and fastener. Each entry lists material, tolerance, MOQ and lead time.",
+      "blogTitle": "Insights — Sourcing Notes | MILCN",
+      "blogDesc": "Practical notes on sourcing civil industrial goods: inquiry replies, MOQ negotiation, freight selection and product photography.",
+      "aboutTitle": "About — What This Site Is | MILCN",
+      "aboutDesc": "MILCN is a product showcase for civil industrial goods. Browse specifications without an account. No prices, no cart. Contact by email."
+    }
+  },
+
+  "ru": {
+    "nav": { "products": "Продукция", "insights": "Статьи", "about": "О сайте" },
+    "home": {
+      "kicker": "Каталог спецификаций",
+      "h1": "Продукция, которую можно *задать*, сравнить и найти поставщика.",
+      "lede": "Промышленные товары гражданского назначения для поставщиков и владельцев торговых марок. На каждой странице — спецификация, которую покупатель запрашивает первой: материал, допуск, минимальный заказ, срок поставки и сертификация.",
+      "ctaPrimary": "Смотреть каталог",
+      "ctaSecondary": "О сайте",
+      "latestProducts": "Новые позиции",
+      "allProducts": "Вся продукция",
+      "latestInsights": "Свежие статьи",
+      "allInsights": "Все статьи"
+    },
+    "products": {
+      "kicker": "Каталог",
+      "h1": "Продукция",
+      "lede": "Каталог по категориям. На каждой странице — техническая спецификация: материал, допуск, минимальный заказ, срок поставки и сертификация."
+    },
+    "blog": {
+      "kicker": "Журнал",
+      "h1": "Статьи",
+      "lede": "Практические заметки о закупке промышленных товаров: что проверять, что спрашивать и где бывают неожиданности."
+    },
+    "about": {
+      "kicker": "О сайте",
+      "h1": "Что это за сайт",
+      "lede": "Витрина спецификаций промышленных товаров гражданского назначения — только технические данные, без интернет-магазина.",
+      "purposeTitle": "Назначение",
+      "purposeText": "Сайт показывает, с чем мы работаем. На каждой странице товара — характеристики, по которым покупатель оценивает пригодность: материал, размеры, допуск, минимальный заказ, срок поставки и сертификация.",
+      "canDoTitle": "Что здесь можно делать",
+      "canDoText": "Просматривать каталог, фильтровать по категориям и читать заметки о закупках. Всё доступно без регистрации — нет корзины, нет оформления заказа и нет входа в аккаунт.",
+      "notTitle": "Чем это не является",
+      "notText": "Это только витрина. Цены не публикуются, заказы через сайт не принимаются. Значения характеристик ориентировочные и подтверждаются письменно по запросу.",
+      "contactTitle": "Контакты",
+      "contactLabel": "Эл. почта"
+    },
+    "footer": { "rights": "MILCN. Обновляется еженедельно.", "home": "Главная" },
+    "ui": {
+      "emptyDefault": "Публикаций пока нет — первая появится в ближайшее время.",
+      "emptyProducts": "Товары пока не опубликованы.",
+      "emptyProductsFilter": "По этому фильтру товаров нет.",
+      "emptyPosts": "Статьи пока не опубликованы.",
+      "emptyPostsFilter": "По этому фильтру статей нет.",
+      "filterAll": "Все"
+    },
+    "meta": {
+      "homeTitle": "MILCN — Промышленные товары гражданского назначения",
+      "homeDesc": "Технические спецификации промышленных компонентов: подшипники, гидравлические рукава, фланцы, мотор-редукторы, освещение и крепёж. Материал, допуск, минимальный заказ и сертификация на каждой странице.",
+      "productsTitle": "Продукция — промышленные компоненты | MILCN",
+      "productsDesc": "Промышленные компоненты по категориям: механика, гидравлика, трубная арматура, электрика, освещение и крепёж. В каждой позиции — материал, допуск, минимальный заказ и срок поставки.",
+      "blogTitle": "Статьи — заметки о закупках | MILCN",
+      "blogDesc": "Практические заметки о закупке промышленных товаров: ответы на запросы, согласование минимального заказа, выбор перевозки и съёмка товара.",
+      "aboutTitle": "О сайте — что это | MILCN",
+      "aboutDesc": "MILCN — витрина спецификаций промышленных товаров гражданского назначения. Просмотр без регистрации. Без цен и корзины. Связь по электронной почте."
+    }
+  }
+}
