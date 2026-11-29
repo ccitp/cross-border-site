@@ -1,6 +1,6 @@
 # MILCN
 
-> A product showcase for civil industrial goods — mechanical, hydraulic, electrical and fastener categories. Each product page carries full technical specifications. This site is a catalogue only: no prices, no cart, no checkout.
+> A specification catalogue for civil industrial goods — mechanical, hydraulic, pipe fitting, electrical, lighting and fastener categories. Every product page carries a full technical specification. This site is a catalogue only: no prices, no cart, no checkout, no orders.
 
 ## What this site is
 
@@ -19,10 +19,15 @@ Every product page states: material, dimensions, tolerance or rating, MOQ, lead 
 
 ## Scope and limits
 
-- Products listed are civil industrial goods. No defence, security or controlled items are offered.
-- No pricing is published. No orders are accepted through this site.
+- Products listed are civil industrial goods only.
+- No pricing is published. No orders are accepted through this site. There is no cart, no checkout and no login.
+- Specification values are indicative; confirm by email before relying on them commercially.
 - The catalogue is updated as new specifications are confirmed.
+
+## About the name
+
+The site name is a brand mark, not a description of scope. All listed goods are civil industrial components.
 
 ## Contact
 
-Email: todo@milcn.com (placeholder — to be replaced)
+Email: todo@milcn.com
