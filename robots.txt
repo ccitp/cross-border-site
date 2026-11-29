@@ -7,4 +7,7 @@ Disallow: /token.txt
 Disallow: /.gh_token
 Disallow: /logo-options.html
 
+# 军品目录不做 SEO（发布台已设 noindex，此处为兜底）
+Disallow: /products/defense/
+
 Sitemap: https://milcn.com/sitemap.xml
