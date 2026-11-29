@@ -10,64 +10,71 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="assets/css/style.css?v=9">
 <link rel="canonical" href="https://milcn.com/about">
+<link rel="alternate" hreflang="en" href="https://milcn.com/about">
+<link rel="alternate" hreflang="ru" href="https://milcn.com/ru/about">
+<link rel="alternate" hreflang="x-default" href="https://milcn.com/about">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MILCN">
 <meta property="og:title" content="About — What This Site Is | MILCN">
 <meta property="og:description" content="MILCN is a product showcase for civil industrial goods. Browse specifications without an account. No prices, no cart. Contact by email.">
 <meta property="og:url" content="https://milcn.com/about">
 <meta property="og:image" content="https://milcn.com/assets/img/og-cover.png">
-<meta property="og:locale" content="en">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About — What This Site Is | MILCN">
 <meta name="twitter:description" content="MILCN is a product showcase for civil industrial goods. Browse specifications without an account. No prices, no cart. Contact by email.">
 <meta name="twitter:image" content="https://milcn.com/assets/img/og-cover.png">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "About MILCN", "url": "https://milcn.com/about", "description": "A product showcase for civil industrial goods; specification reference only.", "inLanguage": "en"}</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://milcn.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://milcn.com/about"}]}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "What this site is", "url": "https://milcn.com/about", "description": "MILCN is a product showcase for civil industrial goods. Browse specifications without an account. No prices, no cart. Contact by email.", "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://milcn.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://milcn.com/about"}]}</script>
 </head>
-<body>
+<body data-lang="en" data-root="">
 
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="index.html"><img class="brand-wordmark" src="assets/img/logo-wordmark.svg" alt="MILCN" width="104" height="55"></a>
-    <nav class="nav-links">
-      <a href="products.html">Products</a>
-      <a href="blog.html">Insights</a>
-      <a href="about.html" class="active">About</a>
-    </nav>
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="products.html">Products</a>
+        <a href="blog.html">Insights</a>
+        <a href="about.html" class="active">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a class="lang-opt on" href="about.html" hreflang="en">EN</a>
+        <a class="lang-opt" href="ru/about.html" hreflang="ru">RU</a>
+      </div>
+    </div>
   </div>
 </header>
 
 <main class="wrap">
-  <section class="page-head">
+<section class="page-head">
     <p class="kicker">About</p>
     <h1>What this site is</h1>
     <p class="lede">A product showcase for civil industrial goods — specifications, not storefronts.</p>
   </section>
 
   <section class="section">
-    <div class="rule"></div>
-    <div class="about-grid">
-      <div class="about-card">
-        <h3>Purpose</h3>
+    <div class="cards">
+      <div class="info-card">
+        <h2>Purpose</h2>
         <p>This site exists to show what we work with. Each product page carries the specifications a buyer needs in order to judge fit: material, dimensions, tolerance, MOQ, lead time and certification.</p>
       </div>
-      <div class="about-card">
-        <h3>What you can do here</h3>
+      <div class="info-card">
+        <h2>What you can do here</h2>
         <p>Browse the catalogue, filter by category, and read the notes for sourcing context. Everything is readable without an account — there is no cart, no checkout and no login.</p>
       </div>
-      <div class="about-card">
-        <h3>What it is not</h3>
+      <div class="info-card">
+        <h2>What it is not</h2>
         <p>A showcase only. No prices are quoted and no orders are taken on this site. Specification values are indicative and confirmed in writing on request.</p>
       </div>
-      <div class="about-card">
-        <h3>Contact</h3>
-        <p>Email: <a href="mailto:todo@milcn.com">todo@milcn.com</a><br>
-        <span style="color:var(--faint);font-size:13px;">Placeholder address — replace before going public.</span></p>
+      <div class="info-card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:todo@milcn.com">todo@milcn.com</a></p>
+        <p class="hint-inline">Placeholder address — replace before going public.</p>
       </div>
     </div>
   </section>
@@ -80,10 +87,12 @@
       <a href="index.html">Home</a>
       <a href="products.html">Products</a>
       <a href="blog.html">Insights</a>
+      <a href="about.html">About</a>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/site.js?v=7"></script>
+<script>window.I18N = {"emptyDefault": "Nothing published yet — first entry is on its way.", "emptyProducts": "No products published yet.", "emptyProductsFilter": "No products match this filter.", "emptyPosts": "No notes published yet.", "emptyPostsFilter": "No notes match this filter.", "filterAll": "All"};</script>
+<script src="assets/js/site.js?v=8"></script>
 </body>
 </html>
