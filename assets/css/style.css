@@ -115,6 +115,16 @@ main{ min-height:60vh; }
   gap:8px;
 }
 .brand-mark{ flex:none; }
+.brand-wordmark{
+  display:block;
+  width:104px;
+  height:auto;
+  flex:none;
+}
+/* 低于 26px 高度时弧带会糊，导航栏锁定 55px */
+@media (max-width:420px){
+  .brand-wordmark{ width:88px; }
+}
 .brand .dot{ color:var(--accent); }
 .nav-links{ display:flex; gap:4px; flex-wrap:wrap; }
 .nav-links a{
@@ -573,6 +583,8 @@ footer{
   text-align:center;
   background:var(--surface);
 }
+/* inside a grid, an empty state spans the full row */
+.grid > .empty{ grid-column: 1 / -1; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 900px){
