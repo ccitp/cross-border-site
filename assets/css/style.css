@@ -126,6 +126,43 @@ main{ min-height:60vh; }
   .brand-wordmark{ width:88px; }
 }
 .brand .dot{ color:var(--accent); }
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+/* 语言切换：紧凑分段控件，当前语言实心 */
+.lang-switch{
+  display:inline-flex;
+  border:1px solid var(--line);
+  border-radius:var(--r-sm);
+  overflow:hidden;
+  flex:none;
+}
+.lang-opt{
+  font-family:var(--font-mono);
+  font-size:11px;
+  letter-spacing:0.08em;
+  padding:7px 10px;
+  color:var(--faint);
+  background:var(--surface);
+  line-height:1;
+  min-width:34px;
+  text-align:center;
+}
+.lang-opt.on{
+  background:var(--ink);
+  color:#fff;
+  font-weight:500;
+}
+.lang-opt:not(.on):hover{
+  background:var(--accent-soft);
+  color:var(--accent);
+}
+/* 俄语文本普遍比英语长，标题行高放宽避免挤压 */
+body[data-lang="ru"] h1{ letter-spacing:-0.02em; }
+body[data-lang="ru"] .lede{ max-width:62ch; }
+
 .nav-links{ display:flex; gap:4px; flex-wrap:wrap; }
 .nav-links a{
   font-family:var(--font-display);
