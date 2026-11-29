@@ -6,6 +6,12 @@
 (function () {
   "use strict";
 
+  /* 页面注入的界面文案；缺失时退回英文默认 */
+  var UI = window.I18N || {};
+  function t(key, fallback) {
+    return (UI && UI[key]) ? UI[key] : (fallback || "");
+  }
+
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -70,7 +76,7 @@
   function render(containerId, items, htmlFn) {
     var box = document.getElementById(containerId);
     if (!box) return;
-    renderInto(box, items, htmlFn, "Nothing published yet — first entry is on its way.");
+    renderInto(box, items, htmlFn, t("emptyDefault", "Nothing published yet — first entry is on its way."));
   }
 
   /* Homepage: latest first (data is stored newest-first already) */
@@ -79,9 +85,11 @@
 
   /* List pages with tag filters */
   setupFilteredList("all-products", readData("products-data"), productCard, "products-filters",
-    "No products match this filter.", "No products published yet.");
+    t("emptyProductsFilter", "No products match this filter."),
+    t("emptyProducts", "No products published yet."));
   setupFilteredList("all-posts", readData("posts-data"), postRow, "posts-filters",
-    "No notes match this filter.", "No notes published yet.");
+    t("emptyPostsFilter", "No notes match this filter."),
+    t("emptyPosts", "No notes published yet."));
 
   function setupFilteredList(boxId, items, htmlFn, filterId, noMatchText, emptyText) {
     var box = document.getElementById(boxId);
@@ -125,7 +133,7 @@
         });
       });
 
-      var buttons = [{ label: "All", value: "all" }].concat(
+      var buttons = [{ label: t("filterAll", "All"), value: "all" }].concat(
         tags.slice(0, 8).map(function (t) { return { label: t, value: t }; })
       );
 
