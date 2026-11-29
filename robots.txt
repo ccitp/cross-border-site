@@ -5,9 +5,12 @@ Allow: /
 Disallow: /publisher.html
 Disallow: /token.txt
 Disallow: /.gh_token
+Disallow: /dskey.js
 Disallow: /logo-options.html
+Disallow: /_probe
 
-# 军品目录不做 SEO（发布台已设 noindex，此处为兜底）
+# 军品目录不做 SEO（发布台已设 noindex，此处为中英俄三处兜底）
 Disallow: /products/defense/
+Disallow: /ru/products/defense/
 
 Sitemap: https://milcn.com/sitemap.xml
