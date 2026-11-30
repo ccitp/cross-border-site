@@ -9,19 +9,6 @@
       "scope": "civil",
       "cover": "assets/img/new-generatio-handheld-infrared-gas-imaging-came-1.jpg",
       "url": "products/new-generatio-handheld-infrared-gas-imaging-came.html"
-    },
-    {
-      "slug": "absolute-vigilance-man-portable",
-      "title": "Absolute Vigilance, Man-Portable",
-      "tagline": "An ultra-low SWaP, man-portable C-UAS perception node: a 48-cell MEMS acoustic array plus EO/IR panoramic and telephoto optics, detecting without emitting.",
-      "date": "2026-11-28",
-      "tags": [
-        "C-UAS",
-        "Sensor Fusion",
-        "Man-Portable"
-      ],
-      "cover": "assets/img/absolute-vigilance-man-portable-1.jpg",
-      "url": "products/absolute-vigilance-man-portable.html"
     }
   ]
 }
