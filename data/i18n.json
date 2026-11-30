@@ -1,6 +1,10 @@
 {
   "en": {
-    "nav": { "products": "Products", "insights": "Insights", "about": "About" },
+    "nav": {
+      "products": "Products",
+      "insights": "Insights",
+      "about": "About"
+    },
     "home": {
       "kicker": "Specification catalogue",
       "h1": "Products you can *specify*, compare, and source.",
@@ -35,7 +39,10 @@
       "contactTitle": "Contact",
       "contactLabel": "Email"
     },
-    "footer": { "rights": "MILCN. Updated weekly.", "home": "Home" },
+    "footer": {
+      "rights": "MILCN. Updated weekly.",
+      "home": "Home"
+    },
     "ui": {
       "emptyDefault": "Nothing published yet — first entry is on its way.",
       "emptyProducts": "No products published yet.",
@@ -55,9 +62,12 @@
       "aboutDesc": "MILCN is a product showcase for civil industrial goods. Browse specifications without an account. No prices, no cart. Contact by email."
     }
   },
-
   "ru": {
-    "nav": { "products": "Продукция", "insights": "Статьи", "about": "О сайте" },
+    "nav": {
+      "products": "Продукция",
+      "insights": "Статьи",
+      "about": "О сайте"
+    },
     "home": {
       "kicker": "Каталог спецификаций",
       "h1": "Продукция, которую можно *задать*, сравнить и найти поставщика.",
@@ -92,7 +102,10 @@
       "contactTitle": "Контакты",
       "contactLabel": "Эл. почта"
     },
-    "footer": { "rights": "MILCN. Обновляется еженедельно.", "home": "Главная" },
+    "footer": {
+      "rights": "MILCN. Обновляется еженедельно.",
+      "home": "Главная"
+    },
     "ui": {
       "emptyDefault": "Публикаций пока нет — первая появится в ближайшее время.",
       "emptyProducts": "Товары пока не опубликованы.",
