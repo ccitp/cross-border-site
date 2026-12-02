@@ -1,45 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://milcn.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/"/>
   </url>
+  <url>
+    <loc>https://milcn.com/ru/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/"/>
+  </url>
+
   <url>
     <loc>https://milcn.com/products</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/products"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/products"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/products"/>
   </url>
+  <url>
+    <loc>https://milcn.com/ru/products</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/products"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/products"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/products"/>
+  </url>
+
   <url>
     <loc>https://milcn.com/blog</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/blog"/>
   </url>
+  <url>
+    <loc>https://milcn.com/ru/blog</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/blog"/>
+  </url>
+
   <url>
     <loc>https://milcn.com/about</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/about"/>
   </url>
   <url>
-    <loc>https://milcn.com/products/new-generatio-handheld-infrared-gas-imaging-came</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://milcn.com/products/absolute-vigilance-man-portable</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://milcn.com/blog/new-generatio-handheld-infrared-gas-imaging-came</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://milcn.com/ru/about</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/about"/>
+  </url>
+  <url>
+    <loc>https://milcn.com/privacy</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://milcn.com/ru/privacy</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://milcn.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://milcn.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://milcn.com/privacy"/>
   </url>
 </urlset>
