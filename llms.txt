@@ -12,6 +12,7 @@ MILCN publishes specification sheets for civil industrial components, organised 
 - [Products](https://milcn.com/products): the full catalogue, filterable by category tag (Mechanical, Hydraulic, Pipe Fitting, Electric, Lighting, Fastener, OEM).
 - [Insights](https://milcn.com/blog): practical notes on sourcing, specification and logistics for civil industrial goods.
 - [About](https://milcn.com/about): what the site is for, and contact details.
+- [Privacy](https://milcn.com/privacy): what this site stores (no tracking cookies, no analytics profiles).
 
 ## Product data
 
@@ -23,6 +24,7 @@ Every product page states: material, dimensions, tolerance or rating, MOQ, lead 
 - No pricing is published. No orders are accepted through this site. There is no cart, no checkout and no login.
 - Specification values are indicative; confirm by email before relying on them commercially.
 - The catalogue is updated as new specifications are confirmed.
+- Listings are informational and do not constitute a quotation or an offer. Export classification, licensing and end-use compliance are confirmed in writing before shipment.
 
 ## About the name
 
@@ -30,4 +32,4 @@ The site name is a brand mark, not a description of scope. All listed goods are 
 
 ## Contact
 
-Email: todo@milcn.com
+Email: all@milcn.com
