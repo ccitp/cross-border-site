@@ -6,9 +6,9 @@
       "about": "About"
     },
     "home": {
-      "kicker": "HIGH-END HARDWARE, SOURCED FROM CHINA",
-      "h1": "Built in China. Benchmarked against the world",
-      "lede": "Not the catalogue you've seen. A closer look at what China builds now.",
+      "kicker": "Specification catalogue",
+      "h1": "Products you can *specify*, compare, and source.",
+      "lede": "Civil industrial goods for private label and wholesale buyers. Every page carries the specification sheet buyers ask for first — material, tolerance, MOQ, lead time and certification.",
       "ctaPrimary": "Browse the catalogue",
       "ctaSecondary": "What this site is",
       "latestProducts": "Latest products",
@@ -37,11 +37,14 @@
       "notTitle": "What it is not",
       "notText": "A showcase only. No prices are quoted and no orders are taken on this site. Specification values are indicative and confirmed in writing on request.",
       "contactTitle": "Contact",
-      "contactLabel": "Email"
+      "contactLabel": "Email",
+      "contactEmail": "all@milcn.com"
     },
     "footer": {
       "rights": "MILCN. Updated weekly.",
-      "home": "Home"
+      "home": "Home",
+      "disclaimer": "Product listings on this site are for information only and do not constitute a quotation, an offer, or a commitment to supply. Export classification, licensing and end-use compliance are the responsibility of the buyer and are confirmed in writing before shipment.",
+      "privacy": "Privacy"
     },
     "ui": {
       "emptyDefault": "Nothing published yet — first entry is on its way.",
@@ -59,7 +62,39 @@
       "blogTitle": "Insights — Sourcing Notes | MILCN",
       "blogDesc": "Practical notes on sourcing civil industrial goods: inquiry replies, MOQ negotiation, freight selection and product photography.",
       "aboutTitle": "About — What This Site Is | MILCN",
-      "aboutDesc": "MILCN is a product showcase for civil industrial goods. Browse specifications without an account. No prices, no cart. Contact by email."
+      "aboutDesc": "MILCN is a product showcase for civil industrial goods. Browse specifications without an account. No prices, no cart. Contact by email.",
+      "privacyTitle": "Privacy Policy — MILCN",
+      "privacyDesc": "What milcn.com stores and why: no tracking cookies, no analytics profiles, no data sharing with third parties."
+    },
+    "privacy": {
+      "kicker": "Legal",
+      "h1": "Privacy Policy",
+      "lede": "This site collects as little as possible. Below is exactly what is stored and why.",
+      "sections": [
+        {
+          "title": "What we collect",
+          "body": "This site does not use tracking cookies, advertising pixels or analytics profiles. If you email us or use the contact link, we receive your email address and whatever you choose to send with it."
+        },
+        {
+          "title": "Cookies and storage",
+          "body": "The public pages of this site store no cookies and no local storage entries. Your language preference is expressed in the URL (/ or /ru/) rather than being saved on your device."
+        },
+        {
+          "title": "Server logs",
+          "body": "The site is served by Cloudflare. Cloudflare processes standard request data such as IP address and user agent in order to deliver the pages and protect against abuse. We do not build individual visitor profiles from those logs."
+        },
+        {
+          "title": "Your rights",
+          "body": "If you are in the EEA or the UK, you have the right to ask what personal data we hold about you, to have it corrected, and to have it erased. Write to the address below and we will respond within 30 days."
+        },
+        {
+          "title": "Third parties",
+          "body": "We do not sell, rent or share personal data with third parties. The only external services involved in delivering this site are the hosting provider and the web font provider named in the page source."
+        }
+      ],
+      "contactTitle": "Questions",
+      "contactText": "Privacy questions and data requests go to the same address as everything else.",
+      "contactEmail": "all@milcn.com"
     }
   },
   "ru": {
@@ -100,11 +135,14 @@
       "notTitle": "Чем это не является",
       "notText": "Это только витрина. Цены не публикуются, заказы через сайт не принимаются. Значения характеристик ориентировочные и подтверждаются письменно по запросу.",
       "contactTitle": "Контакты",
-      "contactLabel": "Эл. почта"
+      "contactLabel": "Эл. почта",
+      "contactEmail": "all@milcn.com"
     },
     "footer": {
       "rights": "MILCN. Обновляется еженедельно.",
-      "home": "Главная"
+      "home": "Главная",
+      "disclaimer": "Информация о продукции на этом сайте носит справочный характер и не является коммерческим предложением, офертой или обязательством по поставке. Экспортная классификация, лицензирование и проверка конечного использования подтверждаются письменно до отгрузки и являются ответственностью покупателя.",
+      "privacy": "Политика конфиденциальности"
     },
     "ui": {
       "emptyDefault": "Публикаций пока нет — первая появится в ближайшее время.",
@@ -122,7 +160,39 @@
       "blogTitle": "Статьи — заметки о закупках | MILCN",
       "blogDesc": "Практические заметки о закупке промышленных товаров: ответы на запросы, согласование минимального заказа, выбор перевозки и съёмка товара.",
       "aboutTitle": "О сайте — что это | MILCN",
-      "aboutDesc": "MILCN — витрина спецификаций промышленных товаров гражданского назначения. Просмотр без регистрации. Без цен и корзины. Связь по электронной почте."
+      "aboutDesc": "MILCN — витрина спецификаций промышленных товаров гражданского назначения. Просмотр без регистрации. Без цен и корзины. Связь по электронной почте.",
+      "privacyTitle": "Политика конфиденциальности — MILCN",
+      "privacyDesc": "Что хранит milcn.com и почему: без трекинговых cookie, без аналитических профилей, без передачи данных третьим сторонам."
+    },
+    "privacy": {
+      "kicker": "Правовая информация",
+      "h1": "Политика конфиденциальности",
+      "lede": "Этот сайт собирает минимум данных. Ниже описано, что именно хранится и почему.",
+      "sections": [
+        {
+          "title": "Что мы собираем",
+          "body": "Сайт не использует трекинговые cookie, рекламные пиксели и аналитические профили. Если вы напишете нам письмо или воспользуетесь контактной ссылкой, мы получим ваш адрес электронной почты и то, что вы решите к нему приложить."
+        },
+        {
+          "title": "Cookie и локальное хранилище",
+          "body": "Публичные страницы сайта не сохраняют cookie и записи локального хранилища. Выбранный язык выражается в адресе страницы (/ или /ru/), а не сохраняется на вашем устройстве."
+        },
+        {
+          "title": "Серверные журналы",
+          "body": "Сайт обслуживается Cloudflare. Cloudflare обрабатывает стандартные данные запроса (IP-адрес, user agent), чтобы доставлять страницы и защищаться от злоупотреблений. Мы не строим индивидуальные профили посетителей на основе этих журналов."
+        },
+        {
+          "title": "Ваши права",
+          "body": "Если вы находитесь в ЕЭЗ или Великобритании, вы вправе узнать, какие персональные данные о вас у нас есть, потребовать их исправления или удаления. Напишите на адрес ниже, и мы ответим в течение 30 дней."
+        },
+        {
+          "title": "Третьи стороны",
+          "body": "Мы не продаём, не сдаём в аренду и не передаём персональные данные третьим сторонам. Единственные внешние сервисы, участвующие в работе сайта, — это провайдер хостинга и провайдер веб-шрифтов, указанный в исходном коде страниц."
+        }
+      ],
+      "contactTitle": "Вопросы",
+      "contactText": "Вопросы о конфиденциальности и запросы по данным направляйте на тот же адрес.",
+      "contactEmail": "all@milcn.com"
     }
   }
 }
