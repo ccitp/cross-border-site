@@ -1,6 +1,18 @@
 {
   "products": [
     {
+      "slug": "publisher-smoke-test",
+      "title": "Publisher Smoke Test Pouch",
+      "tagline": "Automated smoke test. Will be deleted after verification.",
+      "date": "2026-12-02",
+      "tags": [
+        "test"
+      ],
+      "scope": "civil",
+      "cover": "",
+      "url": "products/publisher-smoke-test.html"
+    },
+    {
       "slug": "new-generatio-handheld-infrared-gas-imaging-came",
       "title": "New Generatio Handheld Infrared Gas Imaging Camera",
       "tagline": "The new generation handheld infrared gas imaging camera is equipped with a custom bandpass filter, a high-spatial-resolution and high-sensitivity uncooled VOx infrared detector, and infrared gas thermal imaging technology plus AI algorithms. It enables contactless, visualized leak alarms for dozens of gases including methane, Freon, ammonia, and sulfur hexafluoride, while also meeting routine temperature measurement needs. It is an ideal choice for gas safety, emissions management, and equipment maintenance in oil and gas, chemical, power, environmental protection, emergency response, and other industries.",
