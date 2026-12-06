@@ -360,7 +360,9 @@ body[data-lang="ru"] .lede{ max-width:62ch; }
 .post-list{ display:flex; flex-direction:column; }
 .post-row{
   display:flex;
-  flex-direction:column;
+  flex-direction:row;
+  align-items:flex-start;
+  gap:16px;
   gap:6px;
   padding:18px 16px;
   border:none;
@@ -370,6 +372,38 @@ body[data-lang="ru"] .lede{ max-width:62ch; }
   transition:background 140ms ease, padding-left 140ms ease;
 }
 .post-row:hover{ background:var(--surface); padding-left:22px; }
+.post-row .row-text{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  min-width:0;
+  flex:1;
+}
+.post-row .row-thumb{
+  flex:0 0 148px;
+  width:148px;
+  height:100px;
+  border:1px solid var(--line);
+  border-radius:var(--r-sm);
+  overflow:hidden;
+  background:var(--surface);
+}
+.post-row .row-thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.post-row .row-thumb.noimg{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:26px;
+  color:var(--muted);
+  background:var(--accent-soft);
+}
 .post-row .row-top{
   display:flex;
   align-items:center;
@@ -402,6 +436,15 @@ body[data-lang="ru"] .lede{ max-width:62ch; }
 }
 
 /* ---------- detail page ---------- */
+.detail-cover{
+  margin:20px 0 8px;
+  border:1px solid var(--line);
+  border-radius:var(--r-md);
+  overflow:hidden;
+  background:var(--surface);
+}
+.detail-cover img{ width:100%; height:auto; display:block; }
+
 .detail{ padding:var(--sp-48) 0 24px; max-width:760px; }
 .detail h1{
   font-family:var(--font-display);
@@ -455,6 +498,16 @@ body[data-lang="ru"] .lede{ max-width:62ch; }
 .prose img{
   border:1px solid var(--line);
   border-radius:var(--r-sm);
+  margin:0.4em 0 1.2em;
+}
+.prose video{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  border:1px solid var(--line);
+  border-radius:var(--r-sm);
+  background:#000;
   margin:0.4em 0 1.2em;
 }
 .prose code{
@@ -687,7 +740,8 @@ footer{
   .sec-head h2{ font-size:20px; }
   .card{ padding:16px; }
   .card h3{ font-size:16.5px; }
-  .post-row{ padding:14px 10px; }
+  .post-row{ padding:14px 10px; gap:12px; }
+  .post-row .row-thumb{ flex:0 0 96px; width:96px; height:68px; }
   .post-row h3{ font-size:16.5px; }
   .spec-wrap{ padding:4px 14px; }
   .spec-table th{ width:42%; font-size:12px; }
