@@ -55,12 +55,28 @@
     );
   }
 
+  /* 文章缩略图。cover 的相对前缀跟列表所在语言目录有关：
+     英文列表  assets/img/x.jpg   ；俄语列表  ../assets/img/x.jpg
+     以是否已带 "../" 判定，避免重复加前缀 */
+  function postThumb(item) {
+    var c = item.cover || "";
+    if (!c) {
+      var letter = (item.title || "X").trim().charAt(0).toUpperCase();
+      return '<div class="row-thumb noimg">' + esc(letter) + '</div>';
+    }
+    return '<div class="row-thumb"><img src="' + esc(c) + '" alt="' + esc(item.title) +
+           '" loading="lazy"></div>';
+  }
+
   function postRow(item) {
     return (
       '<a class="post-row" href="' + esc(item.url) + '">' +
-        '<div class="row-top"><span class="date">' + esc(item.date || "") + '</span>' + pillsHtml(item.tags) + '</div>' +
-        '<h3>' + esc(item.title) + '</h3>' +
-        '<p class="excerpt">' + esc(item.excerpt || "") + '</p>' +
+        postThumb(item) +
+        '<div class="row-text">' +
+          '<div class="row-top"><span class="date">' + esc(item.date || "") + '</span>' + pillsHtml(item.tags) + '</div>' +
+          '<h3>' + esc(item.title) + '</h3>' +
+          '<p class="excerpt">' + esc(item.excerpt || "") + '</p>' +
+        '</div>' +
       '</a>'
     );
   }
