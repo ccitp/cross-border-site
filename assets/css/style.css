@@ -495,6 +495,26 @@ body[data-lang="ru"] .lede{ max-width:62ch; }
   color:var(--muted);
   margin:0 0 1em;
 }
+/* 标准文章格式里的两列对照表 */
+.post-table{
+  width:100%; border-collapse:collapse; margin:0.2em 0 1.4em;
+  font-size:15px; line-height:1.55;
+}
+.post-table th{
+  text-align:left; vertical-align:bottom;
+  font-family:var(--font-display); font-weight:600;
+  font-size:12px; letter-spacing:0.06em; text-transform:uppercase;
+  color:var(--muted);
+  padding:0 16px 8px 0; border-bottom:1px solid var(--ink);
+}
+.post-table td{
+  padding:11px 16px 11px 0; border-bottom:1px solid var(--line);
+  vertical-align:top; color:var(--ink);
+}
+.post-table th:last-child, .post-table td:last-child{ padding-right:0; }
+.post-table tr:last-child td{ border-bottom:none; }
+.post-table strong{ font-weight:600; }
+
 .prose img{
   border:1px solid var(--line);
   border-radius:var(--r-sm);
@@ -744,6 +764,7 @@ footer{
   .post-row .row-thumb{ flex:0 0 96px; width:96px; height:68px; }
   .post-row h3{ font-size:16.5px; }
   .spec-wrap{ padding:4px 14px; }
+  .post-table{ font-size:14px; }
   .spec-table th{ width:42%; font-size:12px; }
   .spec-table td{ font-size:14px; }
   .filters button{ padding:8px 14px; font-size:12px; }
