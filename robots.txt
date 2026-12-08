@@ -11,6 +11,5 @@ Disallow: /_probe
 
 # 军品目录不做 SEO（发布台已设 noindex，此处为中英俄三处兜底）
 Disallow: /products/defense/
-Disallow: /ru/products/defense/
 
 Sitemap: https://milcn.com/sitemap.xml
