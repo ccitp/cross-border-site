@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Land — Equipment — PRC Defence Open Record</title><meta name="description" content="Publicly documented land platforms with sourced specifications."><link rel="canonical" href="https://milcn.com/equipment/land/"><meta name="color-scheme" content="dark light"><link rel="stylesheet" href="/_astro/index.DadindBG.css"></head> <body> <header class="site"> <div class="wrap nav"> <a class="brand" href="/">PRC DEFENCE <span>OPEN RECORD</span></a> <nav aria-label="Primary"> <ul> <li><a href="/">Home</a></li><li><a href="/equipment/">Equipment</a></li><li><a href="/organizations/">Organizations</a></li><li><a href="/events/">Events</a></li><li><a href="/features/">Features</a></li><li><a href="/timeline/">Timeline</a></li><li><a href="/about/">About</a></li> </ul> </nav> <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch between dark and light theme">Theme</button> </div> </header> <main class="wrap">  <section class="section"> <p class="kicker">Equipment / Land</p> <h1>Land</h1> <p class="lede"><a href="/equipment/">← All categories</a></p> </section> <section class="section"> <div class="empty"> <b>No land entries published yet.</b>
+Entries are added only when a tier-1 source and an archived snapshot exist for every fact.
+</div> </section>  </main> <footer class="site"> <div class="wrap"> <p class="disc">
+Independent, non-commercial project. Compiles and translates information that is already publicly
+        available — official press releases, exhibition materials, company annual reports and open media coverage.
+        Not affiliated with, endorsed by, or representing any government, military or company. Specifications are
+        reproduced as published by their original sources and are not independently verified. No classified, leaked
+        or non-public material is accepted or published. Nothing here constitutes technical guidance, procurement
+        advice or investment advice. Corrections are handled within 48 hours.
+</p> <nav aria-label="Footer"> <a href="/about/">About</a> <a href="/about/methodology/">Methodology</a> <a href="/about/sources/">Sources</a> <a href="/corrections/">Corrections</a> </nav> </div> </footer> <script>
+    (function () {
+      try {
+        if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
+      } catch (e) {}
+      var btn = document.getElementById("theme-toggle");
+      btn.addEventListener("click", function () {
+        var isLight = document.documentElement.dataset.theme === "light";
+        if (isLight) { delete document.documentElement.dataset.theme; localStorage.setItem("theme", "dark"); }
+        else { document.documentElement.dataset.theme = "light"; localStorage.setItem("theme", "light"); }
+      });
+    })();
+  </script> </body> </html>
