@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Aircraft &amp; UAV — Products — PRC Defence Open Record</title><meta name="description" content="Aircraft &#38; UAV products with sourced specifications."><link rel="canonical" href="https://milcn.com/products/air/"><meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:type" content="website"><meta property="og:site_name" content="MILCN — PRC Defence Open Record"><meta property="og:title" content="Aircraft &#38; UAV — Products — PRC Defence Open Record"><meta property="og:description" content="Aircraft &#38; UAV products with sourced specifications."><meta property="og:image" content="https://milcn.com/og-cover.png"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.CURq6JX-.css"></head> <body> <div class="bg-grid" aria-hidden="true"></div> <div class="topbar"> <div class="wrap"> <span>Independent project</span> <span>Not an official website</span> <span>Public sources only</span> </div> </div> <header class="site"> <div class="wrap nav"> <a class="brand" href="/" aria-label="MILCN — PRC Defence Open Record"> <img src="/logo-wordmark-dark.svg" alt="MILCN" width="104" height="55"> </a> <nav aria-label="Primary"> <ul> <li><a href="/">Home</a></li><li><a href="/products/" aria-current="page">Products</a></li><li><a href="/articles/">Articles</a></li><li><a href="/about/">About</a></li> </ul> </nav> </div> </header> <main class="wrap">  <section class="section"> <p class="kicker">Products / Aircraft &amp; UAV</p> <h1>Aircraft &amp; UAV</h1> <p class="lede"><a href="/products/">← All categories</a></p> </section> <section class="section"> <div class="empty"> <b>No aircraft &amp; uav products published yet.</b>
+A product is added only when every fact has a source and an archived snapshot.
+</div> </section>  </main> <footer class="site"> <div class="wrap"> <div class="cols"> <div> <h4>Catalogue</h4> <ul> <li><a href="/products/">All products</a></li> <li><a href="/products/air/">Aircraft &amp; UAV</a></li> <li><a href="/products/naval/">Naval</a></li> <li><a href="/products/land/">Land &amp; vehicles</a></li> <li><a href="/products/space/">Space &amp; missile</a></li> <li><a href="/products/components/">Electronics &amp; components</a></li> </ul> </div> <div> <h4>Reading</h4> <ul> <li><a href="/articles/">Articles</a></li> <li><a href="/about/">About this project</a></li> <li><a href="/about/#sources">Source policy</a></li> <li><a href="/about/#corrections">Corrections</a></li> </ul> </div> </div> <p class="disc">
+Independent, non-commercial project. Compiles and translates information that is already publicly
+        available — official press releases, exhibition materials, company annual reports and open media coverage.
+        Not affiliated with, endorsed by, or representing any government, military or company. Specifications are
+        reproduced as published by their original sources and are not independently verified. No classified, leaked
+        or non-public material is accepted or published. Nothing here constitutes technical guidance, procurement
+        advice or investment advice. Corrections are handled within 48 hours.
+</p> </div> </footer> <script>
+    (function () {
+      /* 动效只作用于装饰性分隔线：正文始终静态可读（文档第十一章）。
+         系统开启「减少动态效果」时完全跳过。 */
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      var heads = document.querySelectorAll(".section h2");
+      var rules = [];
+      heads.forEach(function (h) {
+        var r = document.createElement("div");
+        r.className = "rule";
+        h.parentNode.insertBefore(r, h);
+        rules.push(r);
+      });
+      if (!("IntersectionObserver" in window)) {
+        rules.forEach(function (r) { r.classList.add("in"); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.2 });
+      rules.forEach(function (r) { io.observe(r); });
+    })();
+  </script> </body> </html>
