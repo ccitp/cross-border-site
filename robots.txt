@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://milcn.com/sitemap-index.xml

@@ -1,0 +1,36 @@
+# Legacy routes — Cloudflare Pages redirects.
+# Cloudflare Pages applies _redirects even when a static asset matches the path.
+# Keep old inbound links working and stop the JS "Moved" pages from being indexed.
+
+/equipment/air/ /products/air/ 301
+/equipment/air /products/air/ 301
+/equipment/naval/ /products/naval/ 301
+/equipment/naval /products/naval/ 301
+/equipment/land/ /products/land/ 301
+/equipment/land /products/land/ 301
+/equipment/space/ /products/space/ 301
+/equipment/space /products/space/ 301
+/equipment/missile/ /products/space/ 301
+/equipment/missile /products/space/ 301
+/equipment/unmanned/ /products/air/ 301
+/equipment/unmanned /products/air/ 301
+/equipment/electronic/ /products/components/ 301
+/equipment/electronic /products/components/ 301
+/equipment/* /products/ 301
+/equipment/ /products/ 301
+/equipment /products/ 301
+
+/events/ /about/ 301
+/events /about/ 301
+/features/ /articles/ 301
+/features /articles/ 301
+/organizations/ /about/ 301
+/organizations /about/ 301
+/timeline/ / 301
+/timeline / 301
+/corrections/ /about/#corrections 301
+/corrections /about/#corrections 301
+/about/methodology/ /about/#sources 301
+/about/methodology /about/#sources 301
+/about/sources/ /about/#sources 301
+/about/sources /about/#sources 301
